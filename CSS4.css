@@ -1,0 +1,136 @@
+/* =========================================
+   GLOBAL RESET & BASE STYLES
+========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.7;
+    padding: 40px 20px;
+}
+body, html {
+    height: 100%;
+}
+
+/* The hero image */
+.hero-image {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("Scareware.png");
+
+  /* Set a specific height */
+  height: 150%;
+
+  /* Position and center the image to scale nicely on all screens */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+/* Place text in the middle of the image */
+.hero-text {
+  text-align: center;
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+}
+
+/* =========================================
+   HEADINGS
+========================================= */
+h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: #f8fafc;
+    text-align: center;
+}
+
+h2 {
+    font-size: 28px;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    color: #93c5fd;
+}
+
+/* =========================================
+   PARAGRAPHS
+========================================= */
+p {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+/* =========================================
+   LISTS
+========================================= */
+ul {
+    margin-left: 25px;
+    margin-bottom: 20px;
+}
+
+ul li {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+.button,
+button {
+    display: block;
+    width: 60%;
+    padding: 16px;
+    margin: 12px auto;
+
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+
+    background: #3b82f6;
+    color: #0f172a;
+
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+	/* Center the button group */
+
+}
+
+}
+
+.button:hover,
+button:hover {
+    background: #60a5fa;
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   CARD-STYLE CONTENT WRAPPER
+========================================= */
+body > * {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* =========================================
+   ANIMATION
+========================================= */
+body {
+    animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
